@@ -2,6 +2,9 @@
   "name": "Nailong — UCH AI Arena (Codespace)",
   "image": "mcr.microsoft.com/devcontainers/python:3.12",
   "features": {
+    "ghcr.io/devcontainers/features/sshd:1": {
+      "version": "latest"
+    },
     "ghcr.io/devcontainers/features/dotnet:2": {
       "version": "8.0"
     },
