@@ -88,21 +88,23 @@ def detect(ffmpeg_exe, force_refresh=False):
 
     chosen_dec = "cpu"
     decode_args = []
-    # Match decoder to the detected GPU vendor when possible; otherwise pick first supported OS HW decoder.
-    dec_order = (
-        ("videotoolbox",) if sys.platform == "darwin"
-        else ("cuda", "d3d11va", "dxva2") if chosen_enc == "h264_nvenc"
-        else ("qsv", "d3d11va", "dxva2") if chosen_enc == "h264_qsv"
-        else ("d3d11va", "dxva2", "cuda", "qsv")
-    )
-    for dec in dec_order:
-        if dec in hwaccels:
-            chosen_dec = dec
-            decode_args = ["-hwaccel", dec]
-            break
+    # Only attach a hardware decoder when a real hardware encoder probed OK;
+    # ffmpeg -hwaccels lists compiled-in backends (e.g. cuda on CPU-only Linux containers).
+    if chosen_enc:
+        dec_order = (
+            ("videotoolbox",) if sys.platform == "darwin"
+            else ("cuda", "d3d11va", "dxva2") if chosen_enc == "h264_nvenc"
+            else ("qsv", "d3d11va", "dxva2") if chosen_enc == "h264_qsv"
+            else ("d3d11va", "dxva2", "qsv")
+        )
+        for dec in dec_order:
+            if dec in hwaccels:
+                chosen_dec = dec
+                decode_args = ["-hwaccel", dec]
+                break
 
     profile = {
-        "gpu": bool(chosen_enc) or chosen_dec != "cpu",
+        "gpu": bool(chosen_enc),
         "encoder": chosen_enc or "libx264",
         "decoder": chosen_dec,
         "decodeArgs": decode_args,
