@@ -23,7 +23,7 @@ namespace AIArena
         readonly uint processId = (uint)System.Diagnostics.Process.GetCurrentProcess().Id;
         int sampledFrame = -1;
         readonly bool[] held = new bool[3], pressed = new bool[3], released = new bool[3];
-        bool Windows => Application.platform == RuntimePlatform.WindowsPlayer;
+        bool Windows => PlatformCompat.IsWindows;
 
         void SampleButtons()
         {
@@ -59,9 +59,9 @@ namespace AIArena
 
         void Update()
         {
-            if (!HudPanel.Open || !Windows || !Application.isFocused) return;
+            if (!HudPanel.Open || !Application.isFocused) return;
             UnityEngine.Cursor.lockState = CursorLockMode.None;
-            ClipCursor(IntPtr.Zero);
+            if (Windows) ClipCursor(IntPtr.Zero);
         }
     }
 }
