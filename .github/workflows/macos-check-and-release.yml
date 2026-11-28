@@ -1,0 +1,120 @@
+name: macOS Compatibility Check & Release Packaging
+
+on:
+  push:
+    branches: [ main, master ]
+    tags: [ "v*" ]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  macos-compat-and-package:
+    name: macOS Native Compatibility & Package (macos-latest)
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install Python test/runtime dependencies & verify macOS VideoToolbox FFmpeg
+        run: |
+          python3 -m pip install --upgrade pip
+          python3 -m pip install pillow numpy
+          command -v ffmpeg || HOMEBREW_NO_AUTO_UPDATE=1 brew install ffmpeg || true
+          ffmpeg -hide_banner -encoders | grep -i videotoolbox || true
+
+      - name: Validate macOS shell script syntax (bash -n)
+        run: |
+          bash -n scripts/install_mac.sh
+          bash -n scripts/start_arena_mac.sh
+          bash -n scripts/start_arena_mac.command
+
+      - name: Run full Python & macOS compatibility test suite on real macOS
+        run: |
+          python3 -m unittest discover -s tests -p "test_*.py" -v
+          node --test tests/reasoning-settings.test.cjs
+
+      - name: Verify real macOS Python module imports & hw_codec VideoToolbox detection
+        run: |
+          python3 - <<'PY'
+          import sys
+          sys.path.insert(0, "tournament")
+          import virtual_desktop, hw_codec, recording, visual_context, video_editor, orchestrator
+          assert sys.platform == "darwin", sys.platform
+          vd = virtual_desktop.ensure_game_on_desktop()
+          assert vd.get("ok") is False, vd
+          ff = recording.ffmpeg_path()
+          print("macOS ffmpeg:", ff)
+          if ff:
+              prof = hw_codec.detect(ff)
+              print("macOS hw_codec profile:", prof)
+          print("ALL REAL MACOS RUNTIME CHECKS PASSED!")
+          PY
+
+      - name: Package macOS release bundle (nailong-uch-macos.zip)
+        run: |
+          python3 scripts/package_release.py --platform macos
+          mkdir -p /tmp/verify_mac_pkg
+          unzip -q dist/nailong-uch-macos.zip -d /tmp/verify_mac_pkg
+          /tmp/verify_mac_pkg/install_mac.sh --dry-run
+          ls -la /tmp/verify_mac_pkg
+
+      - name: Upload macOS release zip artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: nailong-uch-macos
+          path: dist/nailong-uch-macos.zip
+
+  windows-package:
+    name: Windows Compatibility & Package (windows-latest)
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Python test suite & package Windows release zip
+        run: |
+          python -m pip install pillow numpy
+          python -m unittest discover -s tests -p "test_*.py" -v
+          python scripts/package_release.py --platform windows
+
+      - name: Upload Windows release zip artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: nailong-uch-windows
+          path: dist/nailong-uch-windows.zip
+
+  publish-release:
+    name: Attach Windows & macOS Packages to GitHub Release
+    needs: [ macos-compat-and-package, windows-package ]
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: release-assets
+          merge-multiple: true
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            release-assets/nailong-uch-windows.zip
+            release-assets/nailong-uch-macos.zip
+          generate_release_notes: true

@@ -1,0 +1,21 @@
+{
+  "name": "Nailong — UCH AI Arena (Codespace)",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/dotnet:2": {
+      "version": "8.0"
+    },
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "20"
+    }
+  },
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg && python3 -m pip install --quiet pillow numpy && python3 -m unittest discover -s tests -p 'test_*.py' -v && python3 scripts/package_release.py --platform macos",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-dotnettools.csharp"
+      ]
+    }
+  }
+}

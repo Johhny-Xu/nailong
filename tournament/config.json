@@ -1,0 +1,106 @@
+{
+  "controller": {
+    "apiKey": "",
+    "model": "jev-1.14.0",
+    "baseUrl": "https://api.typesafe.ai",
+    "stepSeconds": 0.2,
+    "requestTimeoutSec": 8,
+    "waitTimeoutSec": 15,
+    "minConfidence": 0.35,
+    "maxDecisions": 160
+  },
+  "jev": {
+    "baseUrl": "http://127.0.0.1:9385"
+  },
+  "contestants": [
+    {
+      "id": "snake",
+      "name": "Gemini-哈吉米",
+      "player": 1,
+      "provider": "fake",
+      "model": "smart-bot",
+      "character": "SNAKE",
+      "color": "#4ade80",
+      "persona": "老六阴人流：偏爱在必经之路布陷阱，趁乱抢旗。",
+      "baseUrl": "",
+      "apiKey": "",
+      "thinking": {
+        "type": "enabled"
+      },
+      "reasoning_effort": "low"
+    },
+    {
+      "id": "panda",
+      "name": "DeepSeek-大肥鱼",
+      "player": 2,
+      "provider": "mcp",
+      "model": "mcp-external",
+      "character": "PANDA",
+      "color": "#fb923c",
+      "persona": "外部 MCP Agent 选手：任意 OpenAI / Anthropic / Gemini / 本地 Agent 一键接管。",
+      "baseUrl": "",
+      "apiKey": "",
+      "thinking": {
+        "type": "enabled"
+      },
+      "reasoning_effort": "low"
+    },
+    {
+      "id": "horse",
+      "name": "GPT-稳健派",
+      "player": 3,
+      "provider": "fake",
+      "model": "smart-bot",
+      "cliEnabled": false,
+      "character": "HORSE",
+      "color": "#f472b6",
+      "persona": "稳健工程流：优先保证通道可行，再精准卡点抢首达。",
+      "baseUrl": "",
+      "apiKey": "",
+      "thinking": {
+        "type": "enabled"
+      },
+      "reasoning_effort": "low"
+    }
+  ],
+  "dashboardPort": 28900,
+  "gameApi": "http://127.0.0.1:28850",
+  "commentator": {
+    "provider": "fake",
+    "model": "",
+    "persona": "短、口语、带一点损，最多两句。"
+  },
+  "buddy": false,
+  "retry": {
+    "max": 3
+  },
+  "decision": {
+    "timeoutSec": 20,
+    "defaultAction": "skip_round"
+  },
+  "match": {
+    "rounds": 12,
+    "attemptsPerRound": 3,
+    "winScore": 40,
+    "level": "ROOFTOPS",
+    "roundBudgetSec": 3600,
+    "thinkTimeoutSec": 180,
+    "bombStreak": 1,
+    "bombCount": 2,
+    "banterEnabled": true,
+    "thinkTimeoutEnabled": false,
+    "roundBudgetEnabled": false,
+    "playMode": "simultaneous",
+    "emoteResponsesEnabled": true,
+    "liveSpeechEnabled": true,
+    "liveVoiceEnabled": false,
+    "cliPlacementEnabled": true
+  },
+  "mcp": {
+    "enabled": true,
+    "host": "0.0.0.0",
+    "port": 28901,
+    "token": "",
+    "agentTimeoutSec": 95
+  }
+}

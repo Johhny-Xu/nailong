@@ -1,0 +1,3 @@
+# Optional: game-window recording uses the locally installed FFmpeg executable.
+soundcard==0.4.6
+numpy>=1.24

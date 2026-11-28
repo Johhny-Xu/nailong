@@ -1,0 +1,4002 @@
+{
+  "pieces": [
+    {
+      "name": "Block",
+      "display": "Block",
+      "w": 1.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Double Block",
+      "display": "Double Block",
+      "w": 2.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.5,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Triple Block",
+      "display": "Triple Block",
+      "w": 3.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "4-Block",
+      "display": "4-Block",
+      "w": 4.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            -0.5,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "5-Block",
+      "display": "5-Block",
+      "w": 5.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "6-Block",
+      "display": "6-Block",
+      "w": 6.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.5,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Barrel",
+      "display": "Barrel",
+      "w": 2.0,
+      "h": 2.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.5,
+            0.5
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Hay Bale",
+      "display": "Hay Bale",
+      "w": 3.0,
+      "h": 3.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "L-Girder",
+      "display": "L-Girder",
+      "w": 4.0,
+      "h": 4.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.5,
+            0.5
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Stairs",
+      "display": "Stairs",
+      "w": 1.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "FLIPX",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.5,
+            0.5
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Spikey Ball",
+      "display": "Spikey Ball",
+      "w": 0.9,
+      "h": 0.9,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "SpikeBall",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "NONE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Barbed Wire x1",
+      "display": "Barbed Wire x1",
+      "w": 0.9,
+      "h": 0.9,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "BarbedWire",
+        "setPiece": false,
+        "components": [
+          "AttachmentIndicator",
+          "CheckColliding",
+          "CollisionTag",
+          "MultipieceBlock",
+          "MultipiecePart",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": true,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Barbed Wire x2",
+      "display": "Barbed Wire x2",
+      "w": 0.9,
+      "h": 0.9,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "BarbedWire",
+        "setPiece": false,
+        "components": [
+          "AttachmentIndicator",
+          "CheckColliding",
+          "CollisionTag",
+          "MultipieceBlock",
+          "MultipiecePart",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": true,
+          "offset": [
+            -0.5,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Barbed Wire x3",
+      "display": "Barbed Wire x3",
+      "w": 0.9,
+      "h": 0.9,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "BarbedWire",
+        "setPiece": false,
+        "components": [
+          "AttachmentIndicator",
+          "CheckColliding",
+          "CollisionTag",
+          "MultipieceBlock",
+          "MultipiecePart",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": true,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Spring",
+      "display": "Spring",
+      "w": 2.0,
+      "h": 0.9,
+      "metadata": {
+        "category": "SPECIAL",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "Spring"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.5,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "Spring",
+            "field": "Strength",
+            "value": "17.83"
+          },
+          {
+            "component": "Spring",
+            "field": "Direction",
+            "value": "0,1"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Automatic Door",
+      "display": "Automatic Door",
+      "w": 0.5,
+      "h": 3.9,
+      "metadata": {
+        "category": "SPECIAL",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "AutoDoor",
+          "CheckColliding",
+          "CollisionTag",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "AutoDoor",
+            "field": "Interval",
+            "value": "2"
+          },
+          {
+            "component": "AutoDoor",
+            "field": "timed",
+            "value": "true"
+          },
+          {
+            "component": "AutoDoor",
+            "field": "DoorHazardDelay",
+            "value": "0"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Fire Hydrant",
+      "display": "Fire Hydrant",
+      "w": 1.0,
+      "h": 1.9,
+      "metadata": {
+        "category": "SPECIAL",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "FireHydrant",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            -0.5
+          ]
+        },
+        "parameters": [
+          {
+            "component": "FireHydrant",
+            "field": "Interval",
+            "value": "0.5"
+          },
+          {
+            "component": "FireHydrant",
+            "field": "riseTime",
+            "value": "0.833333"
+          },
+          {
+            "component": "FireHydrant",
+            "field": "fallTime",
+            "value": "0"
+          },
+          {
+            "component": "FireHydrant",
+            "field": "riseHeight",
+            "value": "3"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PunchingPlant",
+      "display": "PunchingPlant",
+      "w": 2.9,
+      "h": 2.4,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "PunchingPlant",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "PunchingPlant",
+          "PunchingPlantAnimator"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "PunchingPlant",
+            "field": "FearTime",
+            "value": "0.5"
+          },
+          {
+            "component": "PunchingPlant",
+            "field": "PunchStrength",
+            "value": "20"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Crossbow",
+      "display": "Crossbow",
+      "w": 0.9,
+      "h": 2.0,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "Crossbow",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "ProjectileLauncher"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.5
+          ]
+        },
+        "parameters": [
+          {
+            "component": "ProjectileLauncher",
+            "field": "firstShotDelay",
+            "value": "0"
+          },
+          {
+            "component": "ProjectileLauncher",
+            "field": "initialDelay",
+            "value": "0"
+          },
+          {
+            "component": "ProjectileLauncher",
+            "field": "interval",
+            "value": "1.2"
+          },
+          {
+            "component": "ProjectileLauncher",
+            "field": "Angle",
+            "value": "0"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Ball Launcher",
+      "display": "Ball Launcher",
+      "w": 1.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "TennisBallLauncher",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "ProjectileLauncher"
+        ],
+        "placement": {
+          "orientation": "FLIPX",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "ProjectileLauncher",
+            "field": "firstShotDelay",
+            "value": "0"
+          },
+          {
+            "component": "ProjectileLauncher",
+            "field": "initialDelay",
+            "value": "0"
+          },
+          {
+            "component": "ProjectileLauncher",
+            "field": "interval",
+            "value": "1.6"
+          },
+          {
+            "component": "ProjectileLauncher",
+            "field": "Angle",
+            "value": "315"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Spinning Tire",
+      "display": "Spinning Tire",
+      "w": 2.0,
+      "h": 2.0,
+      "metadata": {
+        "category": "MOVINGPLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "RotateBlock"
+        ],
+        "placement": {
+          "orientation": "FLIPX",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.5,
+            0.5
+          ]
+        },
+        "parameters": [
+          {
+            "component": "RotateBlock",
+            "field": "Degrees",
+            "value": "90"
+          },
+          {
+            "component": "RotateBlock",
+            "field": "RotateSpeed",
+            "value": "120"
+          },
+          {
+            "component": "RotateBlock",
+            "field": "Interval",
+            "value": "1"
+          },
+          {
+            "component": "RotateBlock",
+            "field": "Clockwise",
+            "value": "false"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Trap Door",
+      "display": "Trap Door",
+      "w": 2.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "CollapsingBlock",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "NONE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.5,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CollapsingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Floating Platform",
+      "display": "Floating Platform",
+      "w": 2.0,
+      "h": 0.5,
+      "metadata": {
+        "category": "MOVINGPLATFORM",
+        "killType": "FloatingPlatform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "CollisionTag",
+          "MovingPlatform",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            -0.5,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "MovingPlatform",
+            "field": "moveSpeed",
+            "value": "1"
+          },
+          {
+            "component": "MovingPlatform",
+            "field": "moveAngle",
+            "value": "90"
+          },
+          {
+            "component": "MovingPlatform",
+            "field": "maxDistance",
+            "value": "5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Flipping Spikes",
+      "display": "Flipping Spikes",
+      "w": 0.9,
+      "h": 0.9,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "FlippingBlock",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "CollisionTag",
+          "FlippingBlock",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "FlippingBlock",
+            "field": "Interval",
+            "value": "2"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Spinning Death",
+      "display": "Spinning Death",
+      "w": 4.8,
+      "h": 4.8,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "SpinningDeath",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "RotateBlock",
+          "SpinObject"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "RotateBlock",
+            "field": "Degrees",
+            "value": "360"
+          },
+          {
+            "component": "RotateBlock",
+            "field": "RotateSpeed",
+            "value": "70"
+          },
+          {
+            "component": "RotateBlock",
+            "field": "Interval",
+            "value": "0"
+          },
+          {
+            "component": "RotateBlock",
+            "field": "Clockwise",
+            "value": "true"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Linear Saw",
+      "display": "Linear Saw",
+      "w": 6.0,
+      "h": 1.06,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "LinearSaw",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "LinearSaw",
+          "PlaceableMetadata",
+          "SpinObject"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            -0.5,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Teleporter",
+      "display": "Teleporter",
+      "w": 0.9,
+      "h": 1.9,
+      "metadata": {
+        "category": "SPECIAL",
+        "killType": "",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "Teleporter"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "Teleporter",
+            "field": "TeleportTargetRange",
+            "value": "1"
+          },
+          {
+            "component": "Teleporter",
+            "field": "CoolDownTime",
+            "value": "1.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Horizontal Moving Platform",
+      "display": "Horizontal Moving Platform",
+      "w": 3.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "MOVINGPLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "HorizontalMovingPlatform",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "moveSpeed",
+            "value": "2"
+          },
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "moveAngle",
+            "value": "0"
+          },
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "maxDistance",
+            "value": "6"
+          }
+        ]
+      }
+    },
+    {
+      "name": "3x3 Bomb",
+      "display": "3x3 Bomb",
+      "w": 2.9,
+      "h": 2.9,
+      "metadata": {
+        "category": "BOMB",
+        "killType": "",
+        "setPiece": false,
+        "components": [
+          "Bomb",
+          "BombKillzone",
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "NONE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Blackhole",
+      "display": "Blackhole",
+      "w": 20.0,
+      "h": 20.0,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "BlackHole",
+        "setPiece": false,
+        "components": [
+          "AttractorRepulsor",
+          "Blackhole",
+          "CheckColliding",
+          "CollisionTag",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "Blackhole",
+            "field": "PullStrength",
+            "value": "0"
+          },
+          {
+            "component": "Blackhole",
+            "field": "deathDistance",
+            "value": "0.5"
+          },
+          {
+            "component": "Blackhole",
+            "field": "cutoffDistanceSqr",
+            "value": "20"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Coin",
+      "display": "Coin",
+      "w": 0.9,
+      "h": 0.9,
+      "metadata": {
+        "category": "ITEM",
+        "killType": "",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "Coin",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "NONE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "FerrisWheel",
+      "display": "FerrisWheel",
+      "w": 2.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "MOVINGPLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "FerrisWheel",
+          "MovingLevelBlock",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "FLIPX",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Honey",
+      "display": "Honey",
+      "w": 1.0,
+      "h": 0.3,
+      "metadata": {
+        "category": "ATTACHMENT",
+        "killType": "",
+        "setPiece": false,
+        "components": [
+          "AttachmentIndicator",
+          "CanAttachIndicator",
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "HoneyPiece",
+          "MultipieceBlock",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": true,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "HoneyPiece",
+            "field": "Stickiness",
+            "value": "0.75"
+          },
+          {
+            "component": "HoneyPiece",
+            "field": "JumpStickiness",
+            "value": "-0.4"
+          }
+        ]
+      }
+    },
+    {
+      "name": "HockeyShooter",
+      "display": "HockeyShooter",
+      "w": 0.9,
+      "h": 2.0,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "HockeyShooter",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "HockeyShooter",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "FLIPX",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.5
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Ice",
+      "display": "Ice",
+      "w": 1.0,
+      "h": 0.3,
+      "metadata": {
+        "category": "ATTACHMENT",
+        "killType": "",
+        "setPiece": false,
+        "components": [
+          "AttachmentIndicator",
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Ice",
+          "MultipieceBlock",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": true,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "Ice",
+            "field": "Slickness",
+            "value": "0.98"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Double Ice",
+      "display": "Double Ice",
+      "w": 1.0,
+      "h": 0.3,
+      "metadata": {
+        "category": "ATTACHMENT",
+        "killType": "",
+        "setPiece": false,
+        "components": [
+          "AttachmentIndicator",
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Ice",
+          "MultipieceBlock",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": true,
+          "offset": [
+            0.5,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "Ice",
+            "field": "Slickness",
+            "value": "0.98"
+          },
+          {
+            "component": "Ice",
+            "field": "Slickness",
+            "value": "0.98"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Triple Ice",
+      "display": "Triple Ice",
+      "w": 1.0,
+      "h": 0.3,
+      "metadata": {
+        "category": "ATTACHMENT",
+        "killType": "",
+        "setPiece": false,
+        "components": [
+          "AttachmentIndicator",
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Ice",
+          "MultipieceBlock",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": true,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "Ice",
+            "field": "Slickness",
+            "value": "0.98"
+          },
+          {
+            "component": "Ice",
+            "field": "Slickness",
+            "value": "0.98"
+          },
+          {
+            "component": "Ice",
+            "field": "Slickness",
+            "value": "0.98"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Treadmill",
+      "display": "Treadmill",
+      "w": 3.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "MOVINGPLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "Treadmill",
+          "TreadmillPart"
+        ],
+        "placement": {
+          "orientation": "FLIPX",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "Treadmill",
+            "field": "innerRadius",
+            "value": "0.25"
+          },
+          {
+            "component": "Treadmill",
+            "field": "fullRevolutionTime",
+            "value": "5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Start Plank",
+      "display": "Start Plank",
+      "w": 4.0,
+      "h": 4.5,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "World",
+        "setPiece": false,
+        "components": [
+          "CanvasGroupFader",
+          "CanvasScaler",
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Image",
+          "Localize",
+          "Placeable",
+          "PlaceableMetadata",
+          "Text"
+        ],
+        "placement": {
+          "orientation": "NONE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            -0.5,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Goal Block",
+      "display": "Goal Block",
+      "w": 3.9,
+      "h": 3.96,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "World",
+        "setPiece": true,
+        "components": [
+          "CanvasGroupFader",
+          "CanvasScaler",
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "GoalBlock",
+          "Image",
+          "Localize",
+          "PlaceableMetadata",
+          "Text"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "SetPiece00",
+      "display": "SetPiece00",
+      "w": 1.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "World",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "SetPiece101",
+      "display": "SetPiece101",
+      "w": 2.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "World",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "SetPiece102",
+      "display": "SetPiece102",
+      "w": 3.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "World",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "SetPiece103",
+      "display": "SetPiece103",
+      "w": 4.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "World",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "SetPiece104",
+      "display": "SetPiece104",
+      "w": 8.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "World",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "SetPiece105",
+      "display": "SetPiece105",
+      "w": 16.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "World",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "SetPiece106",
+      "display": "SetPiece106",
+      "w": 4.0,
+      "h": 2.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "World",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "SetPiece107",
+      "display": "SetPiece107",
+      "w": 2.0,
+      "h": 2.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "World",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "SetPiece108",
+      "display": "SetPiece108",
+      "w": 4.0,
+      "h": 4.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "World",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "SetPiece109",
+      "display": "SetPiece109",
+      "w": 8.0,
+      "h": 8.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "World",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "SetPiece110",
+      "display": "SetPiece110",
+      "w": 6.0,
+      "h": 16.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "World",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Bomb Mini",
+      "display": "Bomb Mini",
+      "w": 1.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "BOMB",
+        "killType": "",
+        "setPiece": false,
+        "components": [
+          "Bomb",
+          "BombKillzone",
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "NONE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Bomb Mega",
+      "display": "Bomb Mega",
+      "w": 4.9,
+      "h": 4.9,
+      "metadata": {
+        "category": "BOMB",
+        "killType": "",
+        "setPiece": false,
+        "components": [
+          "Bomb",
+          "BombKillzone",
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "NONE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Spinning Tire Set Piece",
+      "display": "Spinning Tire Set Piece",
+      "w": 2.0,
+      "h": 2.0,
+      "metadata": {
+        "category": "MOVINGPLATFORM",
+        "killType": "World",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "RotateBlock"
+        ],
+        "placement": {
+          "orientation": "FLIPX",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.5,
+            0.5
+          ]
+        },
+        "parameters": [
+          {
+            "component": "RotateBlock",
+            "field": "Degrees",
+            "value": "90"
+          },
+          {
+            "component": "RotateBlock",
+            "field": "RotateSpeed",
+            "value": "120"
+          },
+          {
+            "component": "RotateBlock",
+            "field": "Interval",
+            "value": "1"
+          },
+          {
+            "component": "RotateBlock",
+            "field": "Clockwise",
+            "value": "false"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Honey Set Piece",
+      "display": "Honey Set Piece",
+      "w": 1.0,
+      "h": 0.5,
+      "metadata": {
+        "category": "ATTACHMENT",
+        "killType": "",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "HoneyPiece",
+          "MultipieceBlock",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": true,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "HoneyPiece",
+            "field": "Stickiness",
+            "value": "0.75"
+          },
+          {
+            "component": "HoneyPiece",
+            "field": "JumpStickiness",
+            "value": "-0.4"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Barbed Wire x3 Setpiece",
+      "display": "Barbed Wire x3 Setpiece",
+      "w": 0.9,
+      "h": 0.9,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "BarbedWire",
+        "setPiece": true,
+        "components": [
+          "AttachmentIndicator",
+          "CheckColliding",
+          "CollisionTag",
+          "MultipieceBlock",
+          "MultipiecePart",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": true,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "SetPieceScaffold",
+      "display": "SetPieceScaffold",
+      "w": 1.0,
+      "h": 2.9,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "World",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Horizontal Moving Platform Setpiece",
+      "display": "Horizontal Moving Platform Setpiece",
+      "w": 3.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "MOVINGPLATFORM",
+        "killType": "World",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "HorizontalMovingPlatform",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "moveSpeed",
+            "value": "2"
+          },
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "moveAngle",
+            "value": "0"
+          },
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "maxDistance",
+            "value": "6"
+          }
+        ]
+      }
+    },
+    {
+      "name": "TreadmillSetpiece",
+      "display": "TreadmillSetpiece",
+      "w": 3.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "MOVINGPLATFORM",
+        "killType": "World",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "Treadmill",
+          "TreadmillPart"
+        ],
+        "placement": {
+          "orientation": "FLIPX",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "Treadmill",
+            "field": "innerRadius",
+            "value": "0.25"
+          },
+          {
+            "component": "Treadmill",
+            "field": "fullRevolutionTime",
+            "value": "5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "UpBlower",
+      "display": "UpBlower",
+      "w": 3.0,
+      "h": 10.0,
+      "metadata": {
+        "category": "SPECIAL",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "AnimationTriggersSound",
+          "BlowerPusher",
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "UpBlower",
+          "UpblowerParticleControl"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "BlowerPusher",
+            "field": "strength",
+            "value": "10"
+          },
+          {
+            "component": "BlowerPusher",
+            "field": "maxAirSpeed",
+            "value": "1000"
+          },
+          {
+            "component": "BlowerPusher",
+            "field": "strength",
+            "value": "5"
+          },
+          {
+            "component": "BlowerPusher",
+            "field": "maxAirSpeed",
+            "value": "1000"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Scaffold",
+      "display": "Scaffold",
+      "w": 1.0,
+      "h": 2.9,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Placeable",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "SmoothRotate",
+      "display": "SmoothRotate",
+      "w": 1.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "MOVINGPLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "RotateBlock"
+        ],
+        "placement": {
+          "orientation": "FLIPX",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "RotateBlock",
+            "field": "Degrees",
+            "value": "360"
+          },
+          {
+            "component": "RotateBlock",
+            "field": "RotateSpeed",
+            "value": "90"
+          },
+          {
+            "component": "RotateBlock",
+            "field": "Interval",
+            "value": "0"
+          },
+          {
+            "component": "RotateBlock",
+            "field": "Clockwise",
+            "value": "false"
+          }
+        ]
+      }
+    },
+    {
+      "name": "LongDistanceMove",
+      "display": "LongDistanceMove",
+      "w": 2.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "MOVINGPLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "HorizontalMovingPlatform",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "moveSpeed",
+            "value": "2"
+          },
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "moveAngle",
+            "value": "0"
+          },
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "maxDistance",
+            "value": "14"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SwingingAxe",
+      "display": "SwingingAxe",
+      "w": 1.6,
+      "h": 1.6,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "WreckingBall",
+        "setPiece": false,
+        "components": [
+          "AnimationTriggersSound",
+          "CheckColliding",
+          "ColliderHittingCharacter",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "SwingingAxe"
+        ],
+        "placement": {
+          "orientation": "FLIPX",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "DiagonalMover",
+      "display": "DiagonalMover",
+      "w": 1.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "MOVINGPLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "HorizontalMovingPlatform",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "moveSpeed",
+            "value": "2"
+          },
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "moveAngle",
+            "value": "45"
+          },
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "maxDistance",
+            "value": "8.48528"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PressureTriggerSpikes",
+      "display": "PressureTriggerSpikes",
+      "w": 3.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "PressureTriggerSpikes",
+        "setPiece": false,
+        "components": [
+          "AnimationTriggersSound",
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "PressureTriggerSpikes"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "PressureTriggerSpikes",
+            "field": "lockOutTime",
+            "value": "1"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PaperAirplaneShooter",
+      "display": "PaperAirplaneShooter",
+      "w": 2.0,
+      "h": 4.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "AnimationTriggersSound",
+          "CheckColliding",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "ProjectileLauncher"
+        ],
+        "placement": {
+          "orientation": "FLIPX",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "ProjectileLauncher",
+            "field": "firstShotDelay",
+            "value": "1"
+          },
+          {
+            "component": "ProjectileLauncher",
+            "field": "initialDelay",
+            "value": "0"
+          },
+          {
+            "component": "ProjectileLauncher",
+            "field": "interval",
+            "value": "4"
+          },
+          {
+            "component": "ProjectileLauncher",
+            "field": "Angle",
+            "value": "270"
+          }
+        ]
+      }
+    },
+    {
+      "name": "LongDistanceMove SetPiece",
+      "display": "LongDistanceMove SetPiece",
+      "w": 2.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "MOVINGPLATFORM",
+        "killType": "Platform",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "HorizontalMovingPlatform",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "moveSpeed",
+            "value": "2"
+          },
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "moveAngle",
+            "value": "0"
+          },
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "maxDistance",
+            "value": "14"
+          }
+        ]
+      }
+    },
+    {
+      "name": "DiagonalMover Setpiece",
+      "display": "DiagonalMover Setpiece",
+      "w": 1.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "MOVINGPLATFORM",
+        "killType": "Platform",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "HorizontalMovingPlatform",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "moveSpeed",
+            "value": "2"
+          },
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "moveAngle",
+            "value": "45"
+          },
+          {
+            "component": "HorizontalMovingPlatform",
+            "field": "maxDistance",
+            "value": "8.48528"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SmoothRotate SetPiece",
+      "display": "SmoothRotate SetPiece",
+      "w": 1.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "MOVINGPLATFORM",
+        "killType": "Platform",
+        "setPiece": true,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "RotateBlock"
+        ],
+        "placement": {
+          "orientation": "FLIPX",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "RotateBlock",
+            "field": "Degrees",
+            "value": "360"
+          },
+          {
+            "component": "RotateBlock",
+            "field": "RotateSpeed",
+            "value": "90"
+          },
+          {
+            "component": "RotateBlock",
+            "field": "Interval",
+            "value": "0"
+          },
+          {
+            "component": "RotateBlock",
+            "field": "Clockwise",
+            "value": "false"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SetPiece_InvisibleWall",
+      "display": "SetPiece_InvisibleWall",
+      "w": 225.6,
+      "h": 86.55,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "",
+        "setPiece": false,
+        "components": [
+          "CanvasGroupFader",
+          "CanvasScaler",
+          "CheckColliding",
+          "CollisionTag",
+          "Image",
+          "Placeable",
+          "PlaceableMetadata",
+          "Text"
+        ],
+        "placement": {
+          "orientation": "NONE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            -0.5,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "SetPiece_DeathPit",
+      "display": "SetPiece_DeathPit",
+      "w": 225.6,
+      "h": 86.55,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Deathpit",
+        "setPiece": false,
+        "components": [
+          "CanvasGroupFader",
+          "CanvasScaler",
+          "CheckColliding",
+          "CollisionTag",
+          "Image",
+          "Placeable",
+          "PlaceableMetadata",
+          "Text"
+        ],
+        "placement": {
+          "orientation": "NONE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            -0.5,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "PunchingBlock",
+      "display": "PunchingBlock",
+      "w": 5.8,
+      "h": 1.0,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "PunchingBlock",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "PunchingBlock",
+          "PunchingBlockAnimFeedback",
+          "PunchingBlockHazard",
+          "PunchingBlockProjectileStopper",
+          "PunchingBlockProjectileTrigger",
+          "PunchingBlockTrigger"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "CrumbleBlockA",
+      "display": "CrumbleBlockA",
+      "w": 1.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "NONE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockB",
+      "display": "CrumbleBlockB",
+      "w": 2.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockC",
+      "display": "CrumbleBlockC",
+      "w": 3.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockD",
+      "display": "CrumbleBlockD",
+      "w": 1.0,
+      "h": 3.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockE",
+      "display": "CrumbleBlockE",
+      "w": 2.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockF",
+      "display": "CrumbleBlockF",
+      "w": 2.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockG",
+      "display": "CrumbleBlockG",
+      "w": 2.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockH",
+      "display": "CrumbleBlockH",
+      "w": 2.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockI",
+      "display": "CrumbleBlockI",
+      "w": 2.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            -1.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockJ",
+      "display": "CrumbleBlockJ",
+      "w": 2.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockK",
+      "display": "CrumbleBlockK",
+      "w": 1.0,
+      "h": 2.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockL",
+      "display": "CrumbleBlockL",
+      "w": 1.0,
+      "h": 2.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockM",
+      "display": "CrumbleBlockM",
+      "w": 2.0,
+      "h": 2.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockN",
+      "display": "CrumbleBlockN",
+      "w": 2.0,
+      "h": 2.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockO",
+      "display": "CrumbleBlockO",
+      "w": 3.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockP",
+      "display": "CrumbleBlockP",
+      "w": 3.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            -1.0,
+            1.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockQ",
+      "display": "CrumbleBlockQ",
+      "w": 2.0,
+      "h": 2.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockR",
+      "display": "CrumbleBlockR",
+      "w": 2.0,
+      "h": 3.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CrumbleBlockS",
+      "display": "CrumbleBlockS",
+      "w": 3.0,
+      "h": 2.0,
+      "metadata": {
+        "category": "PLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "CrumblingBlock",
+          "CrumblingBlockCharacterTrigger",
+          "CrumblingBlockProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "CrumblingBlock",
+            "field": "Delay",
+            "value": "0.5"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "fallDelay",
+            "value": "0.4"
+          },
+          {
+            "component": "CrumblingBlock",
+            "field": "colliderOffDelay",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Stopwatch",
+      "display": "Stopwatch",
+      "w": 0.9,
+      "h": 0.9,
+      "metadata": {
+        "category": "ITEM",
+        "killType": "",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "Stopwatch"
+        ],
+        "placement": {
+          "orientation": "NONE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "Stopwatch",
+            "field": "SlowRampTime",
+            "value": "0.5"
+          },
+          {
+            "component": "Stopwatch",
+            "field": "SlowDuration",
+            "value": "5"
+          },
+          {
+            "component": "Stopwatch",
+            "field": "SlowSpeed",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Jetpack",
+      "display": "Jetpack",
+      "w": 0.9,
+      "h": 0.9,
+      "metadata": {
+        "category": "ITEM",
+        "killType": "",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Jetpack",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Jetpack Dispenser",
+      "display": "Jetpack Dispenser",
+      "w": 0.9,
+      "h": 1.9,
+      "metadata": {
+        "category": "SPECIAL",
+        "killType": "",
+        "setPiece": false,
+        "components": [
+          "AnimationTriggersSound",
+          "CheckColliding",
+          "CollisionTag",
+          "JetpackDispenser",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "FLIPX",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.5
+          ]
+        },
+        "parameters": [
+          {
+            "component": "JetpackDispenser",
+            "field": "JetpacksPerRound",
+            "value": "4"
+          },
+          {
+            "component": "JetpackDispenser",
+            "field": "InfiniteJetpacks",
+            "value": "true"
+          },
+          {
+            "component": "JetpackDispenser",
+            "field": "JetpackCooldown",
+            "value": "0.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Spraypaint",
+      "display": "Spraypaint",
+      "w": 2.9,
+      "h": 2.9,
+      "metadata": {
+        "category": "SPECIAL",
+        "killType": "",
+        "setPiece": false,
+        "components": [
+          "AnimationTriggersSound",
+          "BombKillzone",
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "Spraypaint"
+        ],
+        "placement": {
+          "orientation": "NONE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "One Way Door",
+      "display": "One Way Door",
+      "w": 1.32,
+      "h": 3.0,
+      "metadata": {
+        "category": "SPECIAL",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "AutoDoor",
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "DoorAnimatorEvents",
+          "DoorProjectileTrigger",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.5,
+            0.5
+          ]
+        },
+        "parameters": [
+          {
+            "component": "AutoDoor",
+            "field": "Interval",
+            "value": "0.1"
+          },
+          {
+            "component": "AutoDoor",
+            "field": "timed",
+            "value": "false"
+          },
+          {
+            "component": "AutoDoor",
+            "field": "DoorHazardDelay",
+            "value": "0.1"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Beehive",
+      "display": "Beehive",
+      "w": 1.9,
+      "h": 1.9,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "Beehive",
+        "setPiece": false,
+        "components": [
+          "BeeSwarm",
+          "Beehive",
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "GrassAnimator",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.5,
+            0.5
+          ]
+        },
+        "parameters": [
+          {
+            "component": "Beehive",
+            "field": "beeSpeed",
+            "value": "5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Cannon",
+      "display": "Cannon",
+      "w": 1.9,
+      "h": 1.9,
+      "metadata": {
+        "category": "SPECIAL",
+        "killType": "",
+        "setPiece": false,
+        "components": [
+          "AnimalCannon",
+          "CannonProjectileTrigger",
+          "CheckColliding",
+          "CollisionTag",
+          "Comment",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "FLIPXANDY",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.5,
+            0.5
+          ]
+        },
+        "parameters": [
+          {
+            "component": "AnimalCannon",
+            "field": "TimeToLaunch",
+            "value": "0.8"
+          },
+          {
+            "component": "AnimalCannon",
+            "field": "LaunchAnticipation",
+            "value": "0.35"
+          },
+          {
+            "component": "AnimalCannon",
+            "field": "boostCharacterStrength",
+            "value": "35"
+          },
+          {
+            "component": "AnimalCannon",
+            "field": "boostAngle",
+            "value": "45"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Flamethrower",
+      "display": "Flamethrower",
+      "w": 1.9,
+      "h": 1.9,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "Trap",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "Lighter",
+          "LighterAnimationEvents",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "Lighter",
+            "field": "interval",
+            "value": "1.5"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Small Spraypaint",
+      "display": "Small Spraypaint",
+      "w": 1.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "SPECIAL",
+        "killType": "",
+        "setPiece": false,
+        "components": [
+          "AnimationTriggersSound",
+          "BombKillzone",
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "Spraypaint"
+        ],
+        "placement": {
+          "orientation": "NONE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Large Spraypaint",
+      "display": "Large Spraypaint",
+      "w": 4.9,
+      "h": 4.9,
+      "metadata": {
+        "category": "SPECIAL",
+        "killType": "",
+        "setPiece": false,
+        "components": [
+          "AnimationTriggersSound",
+          "BombKillzone",
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "PlaceableMetadata",
+          "Spraypaint"
+        ],
+        "placement": {
+          "orientation": "NONE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.0
+          ]
+        },
+        "parameters": []
+      }
+    },
+    {
+      "name": "Thwomp",
+      "display": "Thwomp",
+      "w": 3.0,
+      "h": 9.9,
+      "metadata": {
+        "category": "TRAP",
+        "killType": "Thwomp",
+        "setPiece": false,
+        "components": [
+          "Anvil",
+          "AnvilDropper",
+          "CheckColliding",
+          "ColliderHittingCharacter",
+          "CollisionTag",
+          "InheritMotion",
+          "PlaceableMetadata",
+          "Thwomp"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.0,
+            0.5
+          ]
+        },
+        "parameters": [
+          {
+            "component": "Thwomp",
+            "field": "restDuration",
+            "value": "1"
+          }
+        ]
+      }
+    },
+    {
+      "name": "DancingMover",
+      "display": "DancingMover",
+      "w": 2.0,
+      "h": 1.0,
+      "metadata": {
+        "category": "MOVINGPLATFORM",
+        "killType": "Platform",
+        "setPiece": false,
+        "components": [
+          "CheckColliding",
+          "ColliderModeControl",
+          "CollisionTag",
+          "DancingMoverCharacterTrigger",
+          "DancingMoverRecordPlayer",
+          "DancingMovingMultipiecePlatform",
+          "LockRotation",
+          "MovingLevelBlock",
+          "PlaceableMetadata"
+        ],
+        "placement": {
+          "orientation": "ROTATE",
+          "ignoresBounds": false,
+          "ignoresRules": false,
+          "needsContact": false,
+          "offset": [
+            0.5,
+            0.0
+          ]
+        },
+        "parameters": [
+          {
+            "component": "DancingMoverRecordPlayer",
+            "field": "movementSpeed",
+            "value": "4.5"
+          },
+          {
+            "component": "DancingMoverRecordPlayer",
+            "field": "returningDelaySeconds",
+            "value": "1"
+          }
+        ]
+      }
+    }
+  ]
+}

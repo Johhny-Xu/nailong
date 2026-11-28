@@ -1,0 +1,34 @@
+# Secrets & local runtime credentials (NEVER commit!)
+tournament/.mimo_key
+*.key
+.env
+.env.*
+
+# Runtime caches, logs, recordings & large media
+logs/
+artifacts/
+dist/
+tournament/voice_cache/
+BepInEx/LogOutput.log*
+BepInEx/cache/
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.raw.wav
+
+# Build outputs & local virtual environments
+mod/AIArena/bin/
+mod/AIArena/obj/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Local scratch/dev drivers
+driver*.py
+mock_llm.py
