@@ -739,13 +739,17 @@ class Iter1AClassFixesTest(unittest.TestCase):
                 orchestrator.STATE["activePlayer"] = orig_active
 
     def test_launch_game_visible_prefers_steam_and_recovers_from_hidden_exebox_desktop(self):
+        import sys
         popen_calls = []
         with mock.patch.object(orchestrator, "_find_steam_exe", return_value=r"C:\Program Files (x86)\Steam\steam.exe"), \
              mock.patch.object(orchestrator.subprocess, "Popen", side_effect=lambda cmd, **kw: popen_calls.append(cmd)):
             orchestrator._launch_game_visible()
-        self.assertEqual(popen_calls, [[r"C:\Program Files (x86)\Steam\steam.exe", "steam://rungameid/386940"]])
+        if sys.platform == "darwin":
+            self.assertEqual(popen_calls, [["open", "steam://rungameid/386940"]])
+        else:
+            self.assertEqual(popen_calls, [[r"C:\Program Files (x86)\Steam\steam.exe", "steam://rungameid/386940"]])
 
-        # When /window reports a hidden sandbox desktop ('exebox-...'), ensure_visible_game_window MUST relaunch via Steam!
+        # When /window reports a hidden sandbox desktop ('exebox-...'), Windows ensure_visible_game_window MUST relaunch via Steam!
         relaunch_calls = []
         game_calls = []
         def fake_game(path, method="GET", body=None, timeout=4):
@@ -756,7 +760,8 @@ class Iter1AClassFixesTest(unittest.TestCase):
                 return {"ok": True, "desktop": "Default", "visible": True, "iconic": False}
             return {"ok": True}
 
-        with mock.patch.object(orchestrator, "game", side_effect=fake_game), \
+        with mock.patch.object(orchestrator.os, "name", "nt"), \
+             mock.patch.object(orchestrator, "game", side_effect=fake_game), \
              mock.patch.object(orchestrator, "_find_steam_exe", return_value=r"C:\Program Files (x86)\Steam\steam.exe"), \
              mock.patch.object(orchestrator.subprocess, "run"), \
              mock.patch.object(orchestrator.time, "sleep"), \

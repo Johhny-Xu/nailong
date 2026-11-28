@@ -165,10 +165,13 @@ class VideoEditorTests(unittest.TestCase):
         self.assertIsNotNone(recording.ffprobe_path())
 
     def test_hw_codec_prefers_gpu_and_supports_cpu_override(self):
+        import sys
         gpu_prof = hw_codec.detect(recording.ffmpeg_path(), force_refresh=True)
-        self.assertTrue(gpu_prof["gpu"])
-        self.assertIn(gpu_prof["encoder"], ("h264_nvenc", "h264_amf", "h264_qsv", "h264_mf"))
-        self.assertIn(gpu_prof["decoder"], ("cuda", "d3d11va", "dxva2", "qsv"))
+        if gpu_prof["gpu"]:
+            self.assertIn(gpu_prof["encoder"], ("h264_nvenc", "h264_amf", "h264_qsv", "h264_mf", "h264_videotoolbox", "h264_vaapi"))
+            self.assertIn(gpu_prof["decoder"], ("cuda", "d3d11va", "dxva2", "qsv", "videotoolbox", "vaapi"))
+        elif sys.platform in ("win32", "darwin"):
+            self.fail(f"Expected hardware codec on {sys.platform}, got {gpu_prof}")
         with patch.dict("os.environ", {"ARENA_VIDEO_CODEC": "cpu"}):
             cpu_prof = hw_codec.detect(recording.ffmpeg_path(), force_refresh=True)
             self.assertFalse(cpu_prof["gpu"])
